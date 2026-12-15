@@ -476,9 +476,12 @@ protocol MagnifierOnboardingProbe: AnyObject {
     @objc public var cmdString: String
     @objc public var showCmdStringLabel: Bool {
         if let parent = OnScreenWidgetView.mapping[self.parentSequence] {
-            return parent.isFolder && parent.folderType == .labeled
+            return parent.isFolder && parent.folderType == .labeled && !self.isWidgetOnboardingButton
         }
         return false
+    }
+    @objc public var isWidgetOnboardingButton: Bool {
+        return self.widgetType == .button && self.widgetLabel == "=restartOnboarding"
     }
     
     @objc public var sequence: Int16 = -1
@@ -1029,6 +1032,9 @@ protocol MagnifierOnboardingProbe: AnyObject {
                 self.buttonMode = .tapToToggle
                 self.highlightAlpha = 0.5
                 self.highlightSizeFactor = 0.56
+            }
+            if self.isWidgetOnboardingButton {
+                self.functionalButtonString = "RESTARTONBOARDING"
             }
         }
         
@@ -1975,7 +1981,9 @@ protocol MagnifierOnboardingProbe: AnyObject {
         setupLabelFonts()
         
         var text = self.widgetLabel.contains("#") ? "\(self.widgetLabel.split(separator: "#").first ?? "")" : LocalizationHelper.localizedString(forKey: self.widgetLabel)
-        
+        let isPartOfWidgetKeyboard = OnScreenWidgetView.mapping[self.parentSequence]?.widgetLabel == "=widgetKeyboard"
+        text = isPartOfWidgetKeyboard ? localizedKeyLabel(text) : text
+
         if !OnScreenWidgetView.editMode, self.widgetType == .touchPad, !self.hasTemporaryLabel {
             text = ""
         }
@@ -2043,7 +2051,7 @@ protocol MagnifierOnboardingProbe: AnyObject {
         let cmdText = cleanedCmdStringLabelText()
         let labelText = label.text ?? label.attributedText?.string ?? ""
         let duplicatesLabelText = cmdText.uppercased() == labelText.uppercased()
-        
+
         let cmdAttr = NSAttributedString(
             string: cmdText,
             attributes: [
@@ -4406,6 +4414,12 @@ protocol MagnifierOnboardingProbe: AnyObject {
             ].contains(Bundle.main.bundleIdentifier) && PublicUtils.isIPad {
                 self.functionalWidgetDelegate?.presentPressureCurveVC()
             }
+        case "RESTARTONBOARDING":
+            let controller = functionalWidgetDelegate as? StreamFrameViewController
+            // Finish the current button/folder release before installing a new mask.
+            DispatchQueue.main.async { [weak controller] in
+                controller?.restartStreamWidgetOnboarding()
+            }
 #endif
         default:
             break
@@ -5301,7 +5315,7 @@ protocol MagnifierOnboardingProbe: AnyObject {
                     UIView.animate(withDuration: duration, animations: {
                         widget.center = folder.center
                     },completion: { finished in
-                        widget.isUserInteractionEnabled = !folded
+                        widget.isUserInteractionEnabled = OnScreenWidgetView.editMode ? !folded : !folder.folded
                         widget.center = folder.folded ? folder.storedCenter : widget.storedCenter
                         widget.isHidden = folder.folded
                         if (widget.widgetType == .touchPad
@@ -6187,4 +6201,30 @@ extension OnScreenWidgetView {
         }
         return input * (stickThumbMaxOffset / stickInputScale)
     }
+}
+
+// MARK: - Widget Localization
+
+extension OnScreenWidgetView {
+
+    private func localizedKeyLabel(_ text: String) -> String {
+        guard text == cmdString else { return text }
+
+        switch Bundle.main.preferredLocalizations.first {
+        case "ko":
+            guard let jamo = Self.dubeolsikJamo[text] else { return text }
+            return "\(text) \(jamo)"
+        default:
+            return text
+        }
+    }
+
+
+    // MARK: - Korean (Dubeolsik)
+    // In Korean, letter keys (cmd is the same single letter, so not gamepad A/B/X/Y) also show the 2-set jamo
+    private static let dubeolsikJamo: [String: String] = [
+        "Q": "ㅂ", "W": "ㅈ", "E": "ㄷ", "R": "ㄱ", "T": "ㅅ", "Y": "ㅛ", "U": "ㅕ", "I": "ㅑ", "O": "ㅐ", "P": "ㅔ",
+        "A": "ㅁ", "S": "ㄴ", "D": "ㅇ", "F": "ㄹ", "G": "ㅎ", "H": "ㅗ", "J": "ㅓ", "K": "ㅏ", "L": "ㅣ",
+        "Z": "ㅋ", "X": "ㅌ", "C": "ㅊ", "V": "ㅍ", "B": "ㅠ", "N": "ㅜ", "M": "ㅡ",
+    ]
 }

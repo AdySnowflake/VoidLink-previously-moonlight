@@ -11,6 +11,12 @@
             "value" : "Disabled"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無効"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -39,6 +45,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Allowed"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "許可"
           }
         },
         "zh-Hans" : {
@@ -71,6 +83,12 @@
             "value" : "Mouse"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マウス"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -101,6 +119,12 @@
             "value" : "Controller Stick"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コントローラースティック"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -129,6 +153,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Drift Correction"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドリフト補正"
           }
         },
         "zh-Hans" : {
@@ -173,6 +203,12 @@
             "value" : "Scroll Sensitivity"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スクロール感度"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -201,6 +237,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Enable On-Screen Widget & Peripherals"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウィジェットと周辺機器を有効化"
           }
         },
         "zh-Hans" : {
@@ -233,6 +275,12 @@
             "value" : "Preferred Codec"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "優先コーデック"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -261,6 +309,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Roll → Left Stick"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ロール（傾き）→左スティック"
           }
         },
         "zh-Hans" : {
@@ -292,6 +346,18 @@
             "state" : "new",
             "value" : "Highlight opacity"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ハイライトの不透明度"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "강조 불투명도"
+          }
         }
       }
     },
@@ -303,6 +369,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Enable PiP"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PiPを有効化"
           }
         },
         "zh-Hans" : {
@@ -335,6 +407,18 @@
             "value" : "no"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "끔"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -363,6 +447,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "yes"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "켬"
           }
         },
         "zh-Hans" : {
@@ -395,6 +491,12 @@
             "value" : "Play Audio on PC"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PCで音声を再生"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -423,6 +525,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Widget Profiles"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウィジェットプロファイル"
           }
         },
         "zh-Hans" : {
@@ -455,6 +563,12 @@
             "value" : "Left Click Delay"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左クリック遅延"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -483,6 +597,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "On-Screen Widgets   "
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面上ウィジェット"
           }
         },
         "zh-Hans" : {
@@ -515,6 +635,12 @@
             "value" : "H.264"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "H.264"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -530,6 +656,12 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "HEVC"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "HEVC"
           }
         },
@@ -551,6 +683,12 @@
             "value" : "AV1"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AV1"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -567,6 +705,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "3 Finger Tap"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3本指タップ"
           }
         },
         "zh-Hans" : {
@@ -599,6 +743,12 @@
             "value" : "4 Finger Tap"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4本指タップ"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -627,6 +777,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "5 Finger Tap"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5本指タップ"
           }
         },
         "zh-Hans" : {
@@ -659,6 +815,12 @@
             "value" : "Disabled"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無効"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -688,6 +850,18 @@
             "state" : "new",
             "value" : "Slide threshold"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スライドしきい値"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "밀기 기준"
+          }
         }
       }
     },
@@ -699,6 +873,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Edge Trigger Sensitivity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面端のトリガー感度"
           }
         },
         "zh-Hans" : {
@@ -731,6 +911,12 @@
             "value" : "Safe Area"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "セーフエリア"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -759,6 +945,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "FullScr/Window"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全画面/ウィンドウ"
           }
         },
         "zh-Hans" : {
@@ -791,6 +983,12 @@
             "value" : "Custom"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタム"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -819,6 +1017,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Gyro Source"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ジャイロ入力元"
           }
         },
         "zh-Hans" : {
@@ -850,6 +1054,18 @@
             "state" : "new",
             "value" : "Label opacity"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ラベルの不透明度"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이름 불투명도"
+          }
         }
       }
     },
@@ -861,6 +1077,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Optimize Game Settings"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゲーム設定を最適化"
           }
         },
         "zh-Hans" : {
@@ -893,6 +1115,12 @@
             "value" : "Background Session"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バックグラウンドセッション"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -921,6 +1149,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Tap any widget to load configuration (per widget)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "任意のウィジェットをタップして設定を読み込む（ウィジェット別）"
           }
         },
         "zh-Hans" : {
@@ -953,6 +1187,12 @@
             "value" : "Remember Menu Fold/Expand"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メニューの開閉状態を記憶"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -981,6 +1221,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Swap Yaw & Roll"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヨー（水平）とロール（傾き）を入れ替え"
           }
         },
         "zh-Hans" : {
@@ -1013,6 +1259,12 @@
             "value" : "Minimum Offset (Gyro→Stick)"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最小オフセット（ジャイロ→スティック）"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1041,6 +1293,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Standard"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "標準"
           }
         },
         "zh-Hans" : {
@@ -1073,6 +1331,12 @@
             "value" : "Metal (Experimental)"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metal（実験的）"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1101,6 +1365,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Passthrough Gestures"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パススルージェスチャー"
           }
         },
         "zh-Hans" : {
@@ -1133,6 +1403,12 @@
             "value" : "Touchpad"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タッチパッド"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1161,6 +1437,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Native Touch"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ネイティブタッチ"
           }
         },
         "zh-Hans" : {
@@ -1193,6 +1475,12 @@
             "value" : "Single Point"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シングルポイント"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1221,6 +1509,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Disabled"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
           }
         },
         "zh-Hans" : {
@@ -1253,6 +1547,12 @@
             "value" : "Curve Exponent"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カーブ指数"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1282,6 +1582,18 @@
             "state" : "new",
             "value" : "Walkmode threshold"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "歩行モードしきい値"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "걷기 모드 기준"
+          }
         }
       }
     },
@@ -1293,6 +1605,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Yaw&Pitch → Right Stick"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヨー（水平）・ピッチ（上下）→右スティック"
           }
         },
         "zh-Hans" : {
@@ -1325,6 +1643,12 @@
             "value" : "Yaw Sensitivity"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヨー感度（水平）"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1353,6 +1677,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Open Toolbox in Streaming"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストリーミング中にツールボックスを開く"
           }
         },
         "zh-Hans" : {
@@ -1397,6 +1727,12 @@
             "value" : "Switch Gyro by Controller"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コントローラーでジャイロ切替"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1425,6 +1761,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Off"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
           }
         },
         "zh-Hans" : {
@@ -1457,6 +1799,12 @@
             "value" : "Simplified"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "簡易"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1485,6 +1833,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Detailed"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細"
           }
         },
         "zh-Hans" : {
@@ -1517,6 +1871,12 @@
             "value" : "Multi-Controller Mode"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マルチコントローラーモード"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1546,6 +1906,18 @@
             "state" : "new",
             "value" : "Roll factor"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ロール係数（傾き）"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "롤 계수"
+          }
         }
       }
     },
@@ -1557,6 +1929,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Streaming Radial Menu Delay"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストリーミング中ラジアルメニュー遅延"
           }
         },
         "zh-Hans" : {
@@ -1589,6 +1967,12 @@
             "value" : "Touch Point Tracking"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タッチポイント追従"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1617,6 +2001,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Slide Distance Threshold"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スライド距離しきい値"
           }
         },
         "zh-Hans" : {
@@ -1649,6 +2039,12 @@
             "value" : "Duplicate"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "複製"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1677,6 +2073,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Blend Physical Stick Input"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "物理スティック入力を合成"
           }
         },
         "zh-Hans" : {
@@ -1709,6 +2111,12 @@
             "value" : "Physical Mouse Wheel Scroll"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "物理マウスホイールのスクロール"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1737,6 +2145,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Off"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
           }
         },
         "zh-Hans" : {
@@ -1769,6 +2183,12 @@
             "value" : "Legacy"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レガシー"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1797,6 +2217,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Queue Buffering"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キューバッファリング"
           }
         },
         "zh-Hans" : {
@@ -1829,6 +2255,12 @@
             "value" : "×2 Interpolation"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "×2フレーム補間"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1857,6 +2289,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Duck Other Apps"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "他のアプリの音量を下げる"
           }
         },
         "zh-Hans" : {
@@ -1889,6 +2327,12 @@
             "value" : "Custom Resolution"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタム解像度"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1917,6 +2361,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Swap A/B X/Y Buttons"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A/B・X/Yボタンを入れ替え"
           }
         },
         "zh-Hans" : {
@@ -1948,6 +2398,18 @@
             "state" : "new",
             "value" : "Profiles"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロファイル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로필"
+          }
         }
       }
     },
@@ -1959,6 +2421,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Height"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高さ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "높이"
           }
         }
       }
@@ -1983,6 +2457,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Gesture Slide Distance"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ジェスチャースライド距離"
           }
         },
         "zh-Hans" : {
@@ -2015,6 +2495,12 @@
             "value" : "Frame Pacing"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フレームペーシング"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2043,6 +2529,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "ExportAll"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一括エクスポート"
           }
         },
         "zh-Hans" : {
@@ -2074,6 +2566,18 @@
             "state" : "new",
             "value" : "Pitch factor"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピッチ係数（上下）"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "피치 계수"
+          }
         }
       }
     },
@@ -2086,6 +2590,18 @@
             "state" : "new",
             "value" : "SensitivityX"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "感度X"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "X 감도"
+          }
         }
       }
     },
@@ -2097,6 +2613,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Audio Engine"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オーディオエンジン"
           }
         },
         "zh-Hans" : {
@@ -2129,6 +2651,12 @@
             "value" : "Emulated Controller Type"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仮想コントローラーの種類"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2157,6 +2685,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Roll Sensitivity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ロール感度（傾き）"
           }
         },
         "zh-Hans" : {
@@ -2189,6 +2723,12 @@
             "value" : "Async Frame Deueue"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非同期フレームデキュー"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2217,6 +2757,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Frame Rate"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フレームレート"
           }
         },
         "zh-Hans" : {
@@ -2249,6 +2795,12 @@
             "value" : "Touch Pointer Velocity"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タッチポインター感度"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2277,6 +2829,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Gyro Sensitivity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ジャイロ感度"
           }
         },
         "zh-Hans" : {
@@ -2308,6 +2866,18 @@
             "state" : "new",
             "value" : "BorderWidth"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "枠線の太さ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "테두리 두께"
+          }
         }
       }
     },
@@ -2319,6 +2889,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Open Settings in Streaming"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストリーミング中に設定を開く"
           }
         },
         "zh-Hans" : {
@@ -2350,6 +2926,18 @@
             "state" : "new",
             "value" : "Border opacity"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "枠線の不透明度"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "테두리 불투명도"
+          }
         }
       }
     },
@@ -2361,6 +2949,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Controller Navigation"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コントローラーナビゲーション"
           }
         },
         "zh-Hans" : {
@@ -2393,6 +2987,12 @@
             "value" : "SDR Performance Workaround"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SDRパフォーマンス回避策"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2422,6 +3022,18 @@
             "state" : "new",
             "value" : "Auto dock timer"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動格納タイマー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동 숨김 시간"
+          }
         }
       }
     },
@@ -2433,6 +3045,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Profile:"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロファイル:"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로필:"
           }
         }
       }
@@ -2446,6 +3070,18 @@
             "state" : "new",
             "value" : "Stick indicator"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スティック表示"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "스틱 표시"
+          }
         }
       }
     },
@@ -2457,6 +3093,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Full Color Range"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フルカラーレンジ"
           }
         },
         "zh-Hans" : {
@@ -2489,6 +3131,18 @@
             "value" : "disabled"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無効"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "꺼짐"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2517,6 +3171,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "enabled"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有効"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "켜짐"
           }
         },
         "zh-Hans" : {
@@ -2549,6 +3215,12 @@
             "value" : "Local Volume"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ローカル音量"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2577,6 +3249,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Delete"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除"
           }
         },
         "zh-Hans" : {
@@ -2609,6 +3287,12 @@
             "value" : "Use Built-in Mic"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内蔵マイクを使用"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2637,6 +3321,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Repeats"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "繰り返し回数"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "반복 횟수"
           }
         },
         "zh-Hans" : {
@@ -2669,6 +3365,12 @@
             "value" : "Map Gyro to"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ジャイロの割り当て先"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2697,6 +3399,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Controller Mouse Velocity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コントローラーマウス速度"
           }
         },
         "zh-Hans" : {
@@ -2729,6 +3437,12 @@
             "value" : "Stereo"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオ"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2757,6 +3471,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Stereo(SDL)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオ（SDL）"
           }
         },
         "zh-Hans" : {
@@ -2789,6 +3509,12 @@
             "value" : "5.1-channel"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5.1チャンネル"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2817,6 +3543,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "7.1-channel"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7.1チャンネル"
           }
         },
         "zh-Hans" : {
@@ -2848,6 +3580,18 @@
             "state" : "new",
             "value" : "Highlight size"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ハイライトサイズ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "강조 크기"
+          }
         }
       }
     },
@@ -2859,6 +3603,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Mouse Pointer Velocity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マウスポインター速度"
           }
         },
         "zh-Hans" : {
@@ -2891,6 +3641,12 @@
             "value" : "Citrix X1 Mouse"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citrix X1マウス"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2919,6 +3675,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Pinch Sensitivity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピンチ感度"
           }
         },
         "zh-Hans" : {
@@ -2951,6 +3713,12 @@
             "value" : "Bitrate"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビットレート"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2979,6 +3747,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Divider Position"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分割位置"
           }
         },
         "zh-Hans" : {
@@ -3011,6 +3785,12 @@
             "value" : "Ctrl Down for Pinch"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピンチ時にCtrlを押す"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3040,6 +3820,18 @@
             "state" : "new",
             "value" : "Height"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高さ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "높이"
+          }
         }
       }
     },
@@ -3051,6 +3843,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "No"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
           }
         },
         "zh-Hant" : {
@@ -3077,6 +3875,12 @@
             "value" : "Yes"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オン"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3100,6 +3904,18 @@
             "state" : "new",
             "value" : "Autotap"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動連打"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동 연타"
+          }
         }
       }
     },
@@ -3112,6 +3928,18 @@
             "state" : "new",
             "value" : "Profile:"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロファイル:"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로필:"
+          }
         }
       }
     },
@@ -3123,6 +3951,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Gyro Mode"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ジャイロモード"
           }
         },
         "zh-Hans" : {
@@ -3155,6 +3989,18 @@
             "value" : "hold"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保持"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "누르고 있기"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3183,6 +4029,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "toggle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切替"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전환"
           }
         },
         "zh-Hans" : {
@@ -3226,6 +4084,18 @@
             "state" : "new",
             "value" : "Component size"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コンポーネントサイズ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구성 요소 크기"
+          }
         }
       }
     },
@@ -3237,6 +4107,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Collected Widgets   "
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "収納済みウィジェット   "
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "넣은 위젯   "
           }
         },
         "zh-Hans" : {
@@ -3281,6 +4163,18 @@
             "value" : "Walk key"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "歩行キー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "걷기 키"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3310,6 +4204,18 @@
             "state" : "new",
             "value" : "Size"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイズ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "크기"
+          }
         }
       }
     },
@@ -3321,6 +4227,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Docked opacity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "格納時の不透明度"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "숨김 상태 불투명도"
           }
         }
       }
@@ -3346,6 +4264,18 @@
             "state" : "new",
             "value" : "Yaw factor"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヨー係数（水平）"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "요 계수"
+          }
         }
       }
     },
@@ -3356,6 +4286,12 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "Haptic Engine"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "Haptic Engine"
           }
         },
@@ -3388,6 +4324,18 @@
             "state" : "new",
             "value" : "Width"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "幅"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "너비"
+          }
         }
       }
     },
@@ -3399,6 +4347,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Sprint key"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダッシュキー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "달리기 키"
           }
         },
         "zh-Hans" : {
@@ -3431,6 +4391,12 @@
             "value" : "Performance Graph  "
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パフォーマンスグラフ"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3459,6 +4425,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "External Display Mode"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部ディスプレイモード"
           }
         },
         "zh-Hans" : {
@@ -3491,6 +4463,12 @@
             "value" : "Reverse Hold Button"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホールドボタンを反転"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3519,6 +4497,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Local Mouse Cursor"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ローカルマウスカーソル"
           }
         },
         "zh-Hans" : {
@@ -3550,6 +4534,18 @@
             "state" : "new",
             "value" : "Alpha"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不透明度"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "불투명도"
+          }
         }
       }
     },
@@ -3561,6 +4557,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Designate Soft Keyboard Height"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソフトウェアキーボードの高さを指定"
           }
         },
         "zh-Hans" : {
@@ -3593,6 +4595,12 @@
             "value" : "Globe Key as Escape"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "地球儀キーをEscapeとして使用"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3623,6 +4631,12 @@
             "value" : "Async Native Touch"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非同期ネイティブタッチ"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3645,6 +4659,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Disabled"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
           }
         },
         "zh-Hans" : {
@@ -3677,6 +4697,12 @@
             "value" : "Press-toggle"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "押して切り替え"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3705,6 +4731,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Hold down"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホールド"
           }
         },
         "zh-Hans" : {
@@ -3737,6 +4769,12 @@
             "value" : "No"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3761,6 +4799,12 @@
             "value" : "Yes"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オン"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3783,6 +4827,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Settings"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정"
           }
         },
         "zh-Hans" : {
@@ -3814,6 +4870,18 @@
             "state" : "new",
             "value" : "Minimum offset"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最小オフセット"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최소 기울기"
+          }
         }
       }
     },
@@ -3825,6 +4893,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "coexist"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共存"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "동시 사용"
           }
         },
         "zh-Hans" : {
@@ -3857,6 +4937,18 @@
             "value" : "exclusive"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "排他"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "단독 사용"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3885,6 +4977,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Mic Volume"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マイク音量"
           }
         },
         "zh-Hans" : {
@@ -3917,6 +5015,12 @@
             "value" : "Touchpad"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タッチパッド"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3945,6 +5049,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Native Touch"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ネイティブタッチ"
           }
         },
         "zh-Hans" : {
@@ -3977,6 +5087,12 @@
             "value" : "Single Point"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シングルポイント"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4005,6 +5121,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Disabled"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
           }
         },
         "zh-Hans" : {
@@ -4037,6 +5159,18 @@
             "value" : "Anchor point"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基準点"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기준점"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4065,6 +5199,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Auto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動"
           }
         },
         "zh-Hans" : {
@@ -4097,6 +5237,12 @@
             "value" : "Built-in"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内蔵"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4125,6 +5271,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "L/R Swapped"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左右入れ替え"
           }
         },
         "zh-Hans" : {
@@ -4157,6 +5309,12 @@
             "value" : "Disabled"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4185,6 +5343,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Soft Keyboard Toolbar"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソフトウェアキーボードツールバー"
           }
         },
         "zh-Hans" : {
@@ -4217,6 +5381,12 @@
             "value" : "Redirect Mic"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マイクをリダイレクト"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4245,6 +5415,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Animated"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アニメーション"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "애니메이션"
           }
         },
         "zh-Hans" : {
@@ -4277,6 +5459,18 @@
             "value" : "Button mode"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボタンモード"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "버튼 모드"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4305,6 +5499,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Slide From Left Edge"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左端からスライド"
           }
         },
         "zh-Hans" : {
@@ -4337,6 +5537,12 @@
             "value" : "Slide From Right Edge"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右端からスライド"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4365,6 +5571,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "slide-toggle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スライド切替"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "밀어서 전환"
           }
         },
         "zh-Hans" : {
@@ -4397,6 +5615,18 @@
             "value" : "slide-hold"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スライド保持"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "밀어서 누르기"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4425,6 +5655,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "normal"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通常"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일반"
           }
         },
         "zh-Hans" : {
@@ -4457,6 +5699,18 @@
             "value" : "tap to toggle"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タップ切替"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "눌러서 전환"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4485,6 +5739,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "movable"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移動可能"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이동 가능"
           }
         },
         "zh-Hans" : {
@@ -4517,6 +5783,18 @@
             "value" : "unfold"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "展開"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "펼치기"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4545,6 +5823,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "fold"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "折りたたみ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "접기"
           }
         },
         "zh-Hans" : {
@@ -4577,6 +5867,18 @@
             "value" : "Button down"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボタン押下"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "버튼 누름"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4605,6 +5907,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Built-in"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内蔵"
           }
         },
         "zh-Hans" : {
@@ -4637,6 +5945,12 @@
             "value" : "Controller"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コントローラー"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4665,6 +5979,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "      Batch move     "
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "       一括移動"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "      일괄 이동     "
           }
         },
         "zh-Hans" : {
@@ -4697,6 +6023,12 @@
             "value" : "Mute in Background"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バックグラウンドでミュート"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4725,6 +6057,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Statistics Overlay"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "統計オーバーレイ"
           }
         },
         "zh-Hans" : {
@@ -4757,6 +6095,12 @@
             "value" : "Toggle Local Soft Keyboard"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソフトウェアキーボードの表示切替"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4785,6 +6129,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Off"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
           }
         },
         "zh-Hans" : {
@@ -4817,6 +6167,12 @@
             "value" : "Auto"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4845,6 +6201,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Built-in"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内蔵"
           }
         },
         "zh-Hans" : {
@@ -4877,6 +6239,12 @@
             "value" : "Controller"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コントローラー"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4905,6 +6273,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "System"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム"
           }
         },
         "zh-Hans" : {
@@ -4937,6 +6311,12 @@
             "value" : "Light"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライト"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4965,6 +6345,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Dark"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダーク"
           }
         },
         "zh-Hans" : {
@@ -4997,6 +6383,12 @@
             "value" : "System"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システム"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5025,6 +6417,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Right Stick Minimum Offset"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右スティック最小オフセット"
           }
         },
         "zh-Hans" : {
@@ -5057,6 +6455,12 @@
             "value" : "PS (Enhanced Haptics)"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PS（拡張ハプティック）"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5085,6 +6489,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Audio Configuration"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オーディオ構成"
           }
         },
         "zh-Hans" : {
@@ -5117,6 +6527,12 @@
             "value" : "Delay Left Click"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左クリックを遅延"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5146,6 +6562,18 @@
             "state" : "new",
             "value" : "Opacity"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不透明度"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "불투명도"
+          }
         }
       }
     },
@@ -5157,6 +6585,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "light"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "弱"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "약하게"
           }
         },
         "zh-Hans" : {
@@ -5189,6 +6629,18 @@
             "value" : "medium"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보통"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5217,6 +6669,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "heavy"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "強"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "강하게"
           }
         },
         "zh-Hans" : {
@@ -5249,6 +6713,18 @@
             "value" : "soft"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソフト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "부드럽게"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5277,6 +6753,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "rigid"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ハード"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "단단하게"
           }
         },
         "zh-Hans" : {
@@ -5309,6 +6797,18 @@
             "value" : "off"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "끔"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5337,6 +6837,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Frames to Buffer"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バッファフレーム数"
           }
         },
         "zh-Hans" : {
@@ -5368,6 +6874,18 @@
             "state" : "new",
             "value" : "SensitivityY"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "感度Y"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Y 감도"
+          }
         }
       }
     },
@@ -5391,6 +6909,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Show Local Keyboard Toolbar                                                      "
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソフトウェアキーボードツールバーを表示"
           }
         },
         "zh-Hans" : {
@@ -5423,6 +6947,12 @@
             "value" : "Button Visual Feedback"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボタンの視覚フィードバック"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5451,6 +6981,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Pinch Gesture"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピンチジェスチャー"
           }
         },
         "zh-Hans" : {
@@ -5483,6 +7019,12 @@
             "value" : "Restore"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "復元"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5512,6 +7054,18 @@
             "state" : "new",
             "value" : "Slide threshold"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スライドしきい値"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "밀기 기준"
+          }
         }
       }
     },
@@ -5523,6 +7077,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Resolution   "
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "解像度"
           }
         },
         "zh-Hans" : {
@@ -5555,6 +7115,18 @@
             "value" : "hovering"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホバー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "호버"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5583,6 +7155,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "left btn"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左ボタン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "왼쪽 버튼"
           }
         },
         "zh-Hans" : {
@@ -5615,6 +7199,18 @@
             "value" : "middle btn"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中ボタン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가운데 버튼"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5643,6 +7239,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "right btn"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右ボタン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오른쪽 버튼"
           }
         },
         "zh-Hans" : {
@@ -5675,6 +7283,18 @@
             "value" : "no click"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリックなし"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클릭 없음"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5704,6 +7324,18 @@
             "state" : "new",
             "value" : "Border width"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "枠線の太さ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "테두리 두께"
+          }
         }
       }
     },
@@ -5715,6 +7347,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "No"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
           }
         },
         "zh-Hant" : {
@@ -5741,6 +7379,12 @@
             "value" : "Yes"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オン"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5763,6 +7407,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "90° Display Rotation"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面を90°回転"
           }
         },
         "zh-Hans" : {
@@ -5795,6 +7445,18 @@
             "value" : "hold"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保持"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "누르고 있기"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5823,6 +7485,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "toggle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切替"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전환"
           }
         },
         "zh-Hans" : {
@@ -5855,6 +7529,12 @@
             "value" : "The recommended value is 2. 1 frame provides the lowest latency, but may require an Ethernet connection."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推奨値は2です。1フレームにすると遅延が最小になりますが、有線LAN接続が必要になる場合があります。"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5883,6 +7563,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Duplicate"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "複製"
           }
         },
         "zh-Hans" : {
@@ -5915,6 +7601,12 @@
             "value" : "External Display Only"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部ディスプレイのみ"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5943,6 +7635,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Vibration style"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "振動スタイル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "진동 방식"
           }
         },
         "zh-Hans" : {
@@ -5975,6 +7679,12 @@
             "value" : "Align with System"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システムに合わせる"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6003,6 +7713,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Reversed"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "反転"
           }
         },
         "zh-Hans" : {
@@ -6035,6 +7751,12 @@
             "value" : "Off"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6063,6 +7785,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Custom"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタム"
           }
         },
         "zh-Hans" : {
@@ -6095,6 +7823,12 @@
             "value" : "Touch Mode"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タッチモード"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6123,6 +7857,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Rendering Mode"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レンダリングモード"
           }
         },
         "zh-Hans" : {
@@ -6155,6 +7895,12 @@
             "value" : "DualSense Haptic Intensity"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DualSense ハプティック強度"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6185,6 +7931,12 @@
             "value" : "Lift Stream View for Local Keyboard                                          "
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーボード表示時に映像を上に移動"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6207,6 +7959,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Send Dummy Event"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダミーイベントを送信"
           }
         },
         "zh-Hans" : {
@@ -6239,6 +7997,18 @@
             "value" : "center"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中央"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가운데"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6267,6 +8037,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "touch point"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タッチ位置"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "터치 지점"
           }
         },
         "zh-Hans" : {
@@ -6299,6 +8081,12 @@
             "value" : "Left Stick Minimum Offset"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左スティック最小オフセット"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6329,6 +8117,12 @@
             "value" : "Slide From Left Edge"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左端からスライド"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6357,6 +8151,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Slide From Right Edge"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右端からスライド"
           }
         },
         "zh-Hans" : {
@@ -6413,6 +8213,12 @@
             "value" : "Single Tap Sensitivity"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シングルタップ感度"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6441,6 +8247,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Touch Move Event Interval"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タッチ移動イベント間隔"
           }
         },
         "zh-Hans" : {
@@ -6473,6 +8285,12 @@
             "value" : "Theme"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テーマ"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6501,6 +8319,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Pitch Sensitivity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピッチ感度（上下）"
           }
         },
         "zh-Hans" : {
@@ -6533,6 +8357,18 @@
             "value" : "    Reveal mode   "
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "        展開モード"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "    펼침 방식   "
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6562,6 +8398,18 @@
             "state" : "new",
             "value" : "Slide threshold"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スライドしきい値"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "밀기 기준"
+          }
         }
       }
     },
@@ -6573,6 +8421,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Import"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インポート"
           }
         },
         "zh-Hans" : {
@@ -6604,6 +8458,18 @@
             "state" : "new",
             "value" : "Profile:"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロファイル:"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로필:"
+          }
         }
       }
     },
@@ -6615,6 +8481,12 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Captured"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャプチャ"
           }
         },
         "zh-Hans" : {
@@ -6647,6 +8519,12 @@
             "value" : "Hidden"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "非表示"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6677,6 +8555,12 @@
             "value" : "Visible"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6705,6 +8589,18 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "DecelerationRate"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "減速率"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "감속률"
           }
         }
       }
